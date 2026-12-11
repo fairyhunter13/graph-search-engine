@@ -1,18 +1,17 @@
 ---
 type: Decision
-resource: src/graphrag/registry.py
+resource: ../../src/graphrag/registry.py
 title: A project registers by claim, keyed on its resolved path, and a row leaves only on request
 description: "The fleet registry keys every row on the resolved path, counts the claims a row carries, and never prunes a row for a missing path."
 tags: [registry, fleet, federation, locking]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: registry
-    resource: src/graphrag/registry.py
+    resource: ../../src/graphrag/registry.py
+    title: "src/graphrag/registry.py"
   - id: entry
-    resource: src/graphrag/entry.py
+    resource: ../../src/graphrag/entry.py
+    title: "src/graphrag/entry.py"
 ---
 
 # The surface

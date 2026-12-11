@@ -1,11 +1,20 @@
 ---
 type: Defect
-resource: src/graphrag/symtab.py, src/graphrag/resolve.py, src/graphrag/resolvedb.py, src/graphrag/indexwrite.py
+resource: ../../src/graphrag/symtab.py
 title: Module identity is Python-shaped, so a Go or PHP import names nothing
 description: "`module_name` spells a module by dotting a file path, and an import row keeps whatever the language wrote. The two spellings agree in Python and Java and in no other language, so `import_edges` writes nothing and a receiver-narrowed call resolves external. 7 of 367 stores hold an IMPORTS edge, and 67.2% of every CALLS edge in the fleet lands on external."
 tags: [resolution, imports, go, php, federation, measurement]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
+sources:
+  - id: resolve
+    resource: ../../src/graphrag/resolve.py
+    title: "src/graphrag/resolve.py"
+  - id: resolvedb
+    resource: ../../src/graphrag/resolvedb.py
+    title: "src/graphrag/resolvedb.py"
+  - id: indexwrite
+    resource: ../../src/graphrag/indexwrite.py
+    title: "src/graphrag/indexwrite.py"
 ---
 
 # What was measured

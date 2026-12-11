@@ -1,6 +1,6 @@
 ---
 type: Defect
-resource: src/graphrag/watch.py
+resource: ../../src/graphrag/watch.py
 title: The isolation probe and the daemon did not run the same experiment
 description: "Retracted 2026-09-01. Two projects were reported as receiving no watch event when 375 roots are armed in one call. All 375 roots hold an inotify watch, the descent covers every directory, and 362 of 375 projects have zero ledger rows because nobody edits them. The isolation probe wrote a file the daemon's filter refuses and the bare library run had no filter, so the two experiments were not the same experiment."
 tags: [watcher, inotify, daemon, retracted]
@@ -8,9 +8,11 @@ status: deprecated
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: loop
-    resource: src/graphrag/watch.py
+    resource: ../../src/graphrag/watch.py
+    title: "src/graphrag/watch.py"
   - id: keep
-    resource: src/graphrag/watch.py
+    resource: ../../src/graphrag/watch.py
+    title: "src/graphrag/watch.py"
 ---
 
 # What was claimed, and retracted

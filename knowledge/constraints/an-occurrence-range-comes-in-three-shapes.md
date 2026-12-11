@@ -1,21 +1,20 @@
 ---
 type: Constraint
-resource: src/graphrag/scip/read.py
+resource: ../../src/graphrag/scip/read.py
 title: An occurrence range comes in three shapes, and scip-java emits only the newest
 description: "SCIP v0.8.0 deprecated the flat integer range for a typed one, and scip-java emits only the typed form, so a one-shape reader gets nothing."
 tags: [scip, wire-format, compatibility, reader]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: scip-read
-    resource: src/graphrag/scip/read.py
+    resource: ../../src/graphrag/scip/read.py
+    title: "src/graphrag/scip/read.py"
   - id: scip-read-test
-    resource: tests/test_scip_read.py
+    resource: ../../tests/test_scip_read.py
+    title: "tests/test_scip_read.py"
   - id: scip-proto
     resource: https://github.com/scip-code/scip/blob/main/scip.proto
-    digest: sha256:b38021b65ef90cbbf6af9c829ff75192859ad9b5da05439ef154bea4ceb2bf03
+    title: "https://github.com/scip-code/scip/blob/main/scip.proto"
 ---
 
 # The three shapes

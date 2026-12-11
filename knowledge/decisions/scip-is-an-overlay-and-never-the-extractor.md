@@ -1,21 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/scip/__init__.py
+resource: ../../src/graphrag/scip/__init__.py
 title: SCIP is an overlay and never the extractor, because a symbol role carries no call role
 description: "SCIP names an occurrence and its roles, and no role is a call, so SCIP upgrades a call site rather than finding one."
 tags: [scip, overlay, extraction, tree-sitter]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: scip-proto
     resource: https://github.com/scip-code/scip/blob/main/scip.proto
-    digest: sha256:b38021b65ef90cbbf6af9c829ff75192859ad9b5da05439ef154bea4ceb2bf03
+    title: "https://github.com/scip-code/scip/blob/main/scip.proto"
   - id: scip-package
-    resource: src/graphrag/scip/__init__.py
+    resource: ../../src/graphrag/scip/__init__.py
+    title: "src/graphrag/scip/__init__.py"
   - id: scip-ingest
-    resource: src/graphrag/scip/ingest.py
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
 ---
 
 # The choice

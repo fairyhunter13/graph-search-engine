@@ -1,20 +1,23 @@
 ---
 type: Decision
-resource: src/graphrag/watch.py, src/graphrag/jobs.py, src/graphrag/index.py
+resource: ../../src/graphrag/watch.py
 title: The watcher hints which files changed, and the whole-tree scan reconciles
 description: "inotify already answers what changed, and `_submit` threw the answer away and submitted a bare root string. The paths ride along as a hint now, so a save hashes those files and not the tree. The hint never replaces the scan: inotify has no replay, so only the unhinted pass heals an event no process saw."
 tags: [watcher, indexing, incrementality, latency, freshness]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: watcher
-    resource: src/graphrag/watch.py
+    resource: ../../src/graphrag/watch.py
+    title: "src/graphrag/watch.py"
   - id: queue
-    resource: src/graphrag/jobs.py
+    resource: ../../src/graphrag/jobs.py
+    title: "src/graphrag/jobs.py"
   - id: pass
-    resource: src/graphrag/index.py
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
   - id: guard
-    resource: tests/test_watch.py
+    resource: ../../tests/test_watch.py
+    title: "tests/test_watch.py"
 ---
 
 # The choice

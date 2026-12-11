@@ -62,17 +62,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
-        with:
-          # setup-go sets GOTOOLCHAIN=local, so the toolchain never upgrades
-          # itself. okf v0.6.1 declares `go 1.26.4` and an older Go refuses it.
-          go-version: "1.26.4"
-      - uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d # v10.0.1
-        with:
-          python-version: "3.12"
-      - run: uv sync --frozen
-      - name: Install the checker, pinned
+      - name: Fetch the OKF v0.3 validator
         run: |
-          go install github.com/fairyhunter13/okf/cmd/okfrules@v0.6.1
-          go install github.com/fairyhunter13/okf/cmd/okf@v0.6.1
-      - run: okfrules -strict check -Werror knowledge
+          curl -fsSL https://raw.githubusercontent.com/open-knowledge-format/open-knowledge-format/dfef2d1572aba0f9a1b7d305f6cf02836b62cce1/skills/okf-generate/scripts/validate.py -o "$RUNNER_TEMP/okf-validate.py"
+          python3 -m pip install --quiet pyyaml
+          echo "OKF_VALIDATE=$RUNNER_TEMP/okf-validate.py" >> "$GITHUB_ENV"
+      - name: OKF v0.3 validation
+        run: python3 "$OKF_VALIDATE" knowledge --strict

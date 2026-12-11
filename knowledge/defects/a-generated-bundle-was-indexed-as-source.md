@@ -1,18 +1,20 @@
 ---
 type: Defect
-resource: src/graphrag/filters.py
+resource: ../../src/graphrag/filters.py
 title: A generated bundle was indexed as source, and one held 28.7% of the fleet's references
 description: "The web tree's hottest callee name is the single character `n`, at 90,156 CALLS edges. No rule refused a machine-written file, and a `.min.js` suffix test refuses none of the six bundles measured."
 tags: [indexing, filters, minified, performance]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: filter
-    resource: src/graphrag/filters.py
+    resource: ../../src/graphrag/filters.py
+    title: "src/graphrag/filters.py"
   - id: discover
-    resource: src/graphrag/discover.py
+    resource: ../../src/graphrag/discover.py
+    title: "src/graphrag/discover.py"
   - id: guard
-    resource: tests/test_perfile.py
+    resource: ../../tests/test_perfile.py
+    title: "tests/test_perfile.py"
 ---
 
 # What is wrong

@@ -1,18 +1,17 @@
 ---
 type: Decision
-resource: src/graphrag/resolve.py
+resource: ../../src/graphrag/resolve.py
 title: Resolution is import-scoped and ranked, and a single edge is never forced
 description: "The resolver matches a call site against what the file imports, and emits every survivor of the best tier with its own confidence."
 tags: [resolution, ranking, confidence, tree-sitter]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: resolve-module
-    resource: src/graphrag/resolve.py
+    resource: ../../src/graphrag/resolve.py
+    title: "src/graphrag/resolve.py"
   - id: resolve-test
-    resource: tests/test_resolve.py
+    resource: ../../tests/test_resolve.py
+    title: "tests/test_resolve.py"
 ---
 
 # The choice

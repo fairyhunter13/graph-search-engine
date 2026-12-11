@@ -1,22 +1,16 @@
 ---
 type: Decision
-resource: knowledge/computations/import-scoping-collapses-the-candidate-set.md
+resource: /computations/import-scoping-collapses-the-candidate-set.md
 title: A stale date is declared only where a re-measurement date is real
 description: "Reachability beats a calendar. The nightly sweep catches a moved page, a rewritten commit and a deleted path, and a date with no owner and no runbook is a scheduled outage."
 tags: [okf, freshness, nightly]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T06:15:16Z }
-sources:
-  - id: nightly
-    resource: knowledge/references/the-fleet-mechanisms-are-recorded-here-not-linked.md
-  - id: fleet-record
-    resource: knowledge/references/the-fleet-mechanisms-are-recorded-here-not-linked.md
 ---
 
 # The fleet already solved freshness a different way
 
 A nightly sweep runs the verifiers across every bundle on the machine and never writes a
-stamp.[^nightly] Its own comment states the design: a timer that writes the stamp it just earned
+stamp. Its own comment states the design: a timer that writes the stamp it just earned
 leaves nobody having decided anything. What it catches is what a date cannot, namely an upstream
 page that moved, a commit rewritten out of a history, and a path deleted under a concept that still
 cites it.
@@ -55,7 +49,3 @@ caller. It is still correct on a day the tree did not move. The real trigger is 
 receipt plus the commit SHA is what reads it. So that concept keeps no `stale_after`, and the
 nightly stays its freshness mechanism.
 
-[^nightly]: `okf-verify-nightly.sh`, which runs the verifiers and never passes the stamp flag. It
-    lives in a private repository, so
-    [the fleet record](../references/the-fleet-mechanisms-are-recorded-here-not-linked.md) carries
-    what it does and this concept cites that.

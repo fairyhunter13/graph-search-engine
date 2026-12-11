@@ -118,7 +118,7 @@ src/graphrag/scip/           the only subpackage, deletable in one move
 src/graphrag/queries/imports/<lang>.scm
 tests/                       real fixtures, no mocks
 docs/                        this pair
-knowledge/                   OKF v0.2, fleet profile
+knowledge/                   OKF v0.3, gated by upstream validate.py --strict
 ```
 
 The rule that keeps it true. A module over 300 lines fails a test, and a new subpackage needs the
@@ -172,9 +172,9 @@ for the callers of a known function and check them by hand.
 | D-09 | Fleet registration across five profiles | done | (ccw) internal/policy/shared.go | T-20, T-21 |
 | D-10 | Two-engine gate and the routing rule | done | (ccw) internal/hooks/treesearch.go | T-22, T-23, T-24, T-25 |
 | D-11 | systemd units and reach enrolment | done | src/graphrag/systemd.py, src/graphrag/reach.py, tests/test_systemd.py, (ccw) internal/hooks/graphragreach.go | T-26, T-27, T-85..T-89, T-117, T-118, T-119, T-120 |
-| D-12 | The OKF profile record and bundle root | done | knowledge/index.md, knowledge/log.md, knowledge/policies, tests/test_bundle.py | T-28, T-38, T-39, T-40, T-126 , T-337 |
+| D-12 | The OKF profile record and bundle root -- superseded: the bundle follows upstream OKF v0.3 | superseded | knowledge/index.md, knowledge/log.md, knowledge/policies | T-28, T-38, T-39, T-40, T-126, T-337 |
 | D-13 | The first working attester | done | knowledge/attesters, knowledge/computations, knowledge/skills, tests/test_attester.py | T-29, T-30, T-41, T-42, T-43, T-44 |
-| D-14 | Gate lines and the attester contract check | done | .githooks/pre-push, knowledge/constraints, knowledge/decisions | T-31, T-32 |
+| D-14 | Gate lines and the attester contract check -- dropped: upstream validate.py --strict is the gate | dropped | .githooks/pre-push, knowledge/constraints, knowledge/decisions | T-31, T-32 |
 | D-15 | Source roots, so a dotted import matches a path | done | src/graphrag/symtab.py, tests/test_resolve.py | T-59 |
 | D-16 | Workspace scope, federation and peer identity | done | src/graphrag/scope.py, src/graphrag/federation.py, src/graphrag/peers.py, tests/test_federation.py | T-65, T-77..T-84 |
 | D-17 | The registry row carries the reach figures | done | src/graphrag/entry.py, src/graphrag/registry.py, src/graphrag/index.py, src/graphrag/cli.py | T-90 |
@@ -188,10 +188,10 @@ for the callers of a known function and check them by hand.
 | D-25 | An import query for each of the 36 remaining `tags.scm` languages | dropped | src/graphrag/queries/imports | T-11 |
 | D-26 | The headless probe, so a selection claim is an artifact of the run | done | scripts/headless_probe.py, tests/test_probe.py | T-127, T-128 |
 | D-27 | An expression receiver names no module, so the call leaves the repo | done | src/graphrag/resolve.py, src/graphrag/config.py, tests/test_resolve.py, tests/test_two_engine.py | T-208 |
-| D-28 | One frontmatter reader, and the trust tier section 5.3 names | done | scripts/okf_frontmatter.py, tests/test_bundle.py | T-192, T-194, T-195 |
-| D-29 | Every index gloss is checked against its concept description | done | .githooks/pre-push, tests/test_bundle.py | T-193 |
+| D-28 | One frontmatter reader, and the trust tier section 5.3 names -- dropped: the reader went with the okf-consume skill | dropped | tests/test_bundle.py | T-192, T-194, T-195 |
+| D-29 | Every index gloss is checked against its concept description -- dropped: the check went with `scripts/check_index_gloss.py` | dropped | .githooks/pre-push, tests/test_bundle.py | T-193 |
 | D-30 | The bundle records what it cannot cite, and the shrink-gate deviation | done | knowledge/references, knowledge/decisions, tests/test_attester.py | T-209 |
-| D-31 | A corrected citation is not a dropped source, and the private URL goes | done | knowledge/decisions, tests/test_bundle.py | T-210 |
+| D-31 | A corrected citation is not a dropped source, and the private URL goes -- dropped: the check went with `scripts/check_no_shrink.py` | dropped | knowledge/decisions, tests/test_bundle.py | T-210 |
 | D-32 | The quiet window, so a burst of saves buys one pass and not one each -- dropped: `D-48` deleted the quiet window in `a7a7884`, and this row asserted the opposite of that one | dropped | src/graphrag/config.py, src/graphrag/index.py, src/graphrag/watch.py, src/graphrag/extract.py, tests/test_watch.py | T-16, T-214, T-215 |
 | D-33 | A receipt carries whether its own run can be read off | done | src/graphrag/config.py, knowledge/attesters, scripts/two_engine_measure.py, tests/test_attester.py, tests/test_two_engine.py, tests/test_resolve.py | T-211, T-212, T-213, T-216, T-217 |
 | D-34 | Prune removes the store directory, so the orphan count reaches zero | done | src/graphrag/cli.py, src/graphrag/registry.py, tests/test_registry.py | T-218 |

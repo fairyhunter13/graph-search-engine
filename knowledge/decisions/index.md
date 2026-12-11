@@ -1,5 +1,6 @@
 # Decision
 
+* [The bundle follows upstream OKF v0.3](the-bundle-follows-upstream-okf-v0-3.md) - This bundle is written to OKF v0.3 with the upstream okf-generate skill and gated by upstream validate.py --strict.
 * [The watch arms in a child process, because arming holds the
   GIL](the-watch-arms-in-a-child-process.md) - watchfiles' `RustNotify` holds the GIL while
   it walks every watched directory, which starves the watchdog pinger. The walk now runs in
@@ -10,7 +11,7 @@
   own file and stored as an edge; every reference that leaves its file is a `refs` row, scored
   on read. The memoized alternative was tested against the fleet and rejected: its
   invalidation input, the `IMPORTS` edge, exists in 7 of 375 stores.
-* [A dead row takes its graph, and the delete is a move](a-dead-row-takes-its-graph-and-the-delete-is-a-move.md) - Dropping a row freed no disk: the graph directory waited for a hand-typed prune. The reaper now takes it, behind an idle floor `GRAPHRAG_PRUNE_MIN_IDLE_S` declared but never implemented, and the removal is a move into a week-long quarantine.
+* [A dead row takes its graph, and the delete is a move](a-dead-row-takes-its-graph-and-the-delete-is-a-move.md) - Removing a row freed no disk at all: the graph stayed until a human typed a prune. The reaper now takes the graph too, behind an idle floor, and it moves it into a week-long quarantine rather than deleting it.
 * [A load-bearing number is an Attested Computation, and its receipt carries the test node and the
   commit](a-measurement-is-an-attested-computation.md) - A passing test proves nothing on its own,
   because the assertion can move in the same commit as the number it guards. The receipt lets a
@@ -31,7 +32,7 @@
   real](a-stale-date-is-declared-only-where-a-remeasurement-is-real.md) - Reachability beats a
   calendar. The nightly sweep catches a moved page, a rewritten commit and a deleted path, and a
   date with no owner and no runbook is a scheduled outage.
-* [An absent directory is three answers and only one is a deletion](an-absent-directory-is-three-answers-and-only-one-is-a-deletion.md) - inotify has no replay, so a repository deleted while the daemon was down reaches no event. The cold-start reconciliation answers `deleted`, `unmounted` or `unknown` from the `st_dev` recorded at enrolment, reports by default, and acts on `deleted` alone.
+* [An absent directory is three answers and only one is a deletion](an-absent-directory-is-three-answers-and-only-one-is-a-deletion.md) - inotify has no replay, so a repository deleted while the daemon was down is invisible forever. The cold-start reconciliation reports rather than acts, and answers four ways: the recorded st_dev is what separates a deleted repository from an unmounted volume.
 * [The SCIP tier reports its readiness before anything acts on it](the-scip-tier-reports-before-it-acts.md) -
   Five tiers per root, printed by `doctor`. Over 375 enrolled roots: 338 `manual`, 120
   `unconfigured`, 21 `absent`, 9 `installable`, 2 `ready` as indexer/root pairs, and 330/114/21/9/2
@@ -81,11 +82,6 @@
   Generated code would add a runtime pin that has to move with it, for a tier that is off by
   default and reads eight messages. The wire format is frozen, so the decoder is the smaller
   liability.
-* [The shrink gate grades warnings, because okf check exits 0 on a
-  shrink](the-shrink-gate-grades-warnings-and-not-the-exit-code.md) - Deprecated on 2026-08-29 with the script. `okf check -against HEAD` reports a shrink as a warning and exits 0, so a gate had to grade the printed output. The reasoning still holds, and augment-never-shrink is instruction now.
-  -against HEAD` as a gate. It reports a shrink as a warning and exits 0, and HEAD at push time is
-  the tree it would compare. So the gate runs the same command against the upstream tip and grades
-  what it prints.
 * [tree-sitter is declined for chunking and adopted for graphs, because those are two
   questions](tree-sitter-is-declined-for-chunking-and-adopted-for-graphs.md) - The semantic engine
   rejected tree-sitter for chunking and dropped a graph tool with it, and that drop stands because

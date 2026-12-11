@@ -1,18 +1,17 @@
 ---
 type: Constraint
-resource: src/graphrag/extract.py
+resource: ../../src/graphrag/extract.py
 title: A member call is about 43% of call sites, and a syntactic rule cannot reach it
 description: "About 43% of call sites are member calls, and no syntactic rule places the receiver, so the engine refuses those sites rather than guessing."
 tags: [extraction, resolution, calls, limits]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: extract-module
-    resource: src/graphrag/extract.py
+    resource: ../../src/graphrag/extract.py
+    title: "src/graphrag/extract.py"
   - id: resolve-test
-    resource: tests/test_resolve.py
+    resource: ../../tests/test_resolve.py
+    title: "tests/test_resolve.py"
 ---
 
 # The shape and the share

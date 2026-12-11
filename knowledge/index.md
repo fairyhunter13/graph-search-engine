@@ -1,5 +1,7 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: graph-search-engine knowledge
+description: Decisions, constraints and runbooks that explain why graph-search-engine is built the way it is.
 ---
 
 # Subdirectories
@@ -14,7 +16,6 @@ okf_version: "0.2"
   executor, its receipt and its attester.
 * [references](references/index.md) - Facts from outside this repo that no citation can reach,
   written down so a reader who cannot fetch them still has them.
-* [policies](policies/index.md) - The rules this repo holds itself to, including the OKF profile
-  it runs and why that profile is stricter than the spec.
+* [policies](policies/index.md) - The rules this repo holds itself to.
 * [skills](skills/index.md) - The run procedures an Attested Computation names in its executor.
 * [defects](defects/index.md) - what went wrong here, what caused it, and what holds it now.

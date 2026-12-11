@@ -1,18 +1,20 @@
 ---
 type: Constraint
-resource: src/graphrag/tools.py, src/graphrag/fanout.py
+resource: ../../src/graphrag/tools.py
 title: An absent name cost 361 sequential store opens, and a window is what fixes it without losing the early stop
 description: "`find_symbol` walked the root plus every member one store at a time. Over the 361-project unit on this host an absent name took a median 57.45 s; four workers in windows took 24.91 s, 2.31x. A plain map over the whole list would have been the wrong fix: a common name is answered by the first store, so a full map would open 361 stores to save nothing."
 tags: [federation, latency, threads, memory]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-04T00:00:00Z }
 sources:
   - id: fanout-module
-    resource: src/graphrag/fanout.py
+    resource: ../../src/graphrag/fanout.py
+    title: "src/graphrag/fanout.py"
   - id: find-symbol
-    resource: src/graphrag/tools.py
+    resource: ../../src/graphrag/tools.py
+    title: "src/graphrag/tools.py"
   - id: fanout-tests
-    resource: tests/test_fanout.py
+    resource: ../../tests/test_fanout.py
+    title: "tests/test_fanout.py"
 ---
 
 # The shape of the walk

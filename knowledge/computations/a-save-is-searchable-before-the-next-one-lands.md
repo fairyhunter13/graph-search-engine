@@ -1,10 +1,9 @@
 ---
 type: Attested Computation
-resource: tests/test_freshness.py
+resource: ../../tests/test_freshness.py
 title: A save is searchable before the next one lands
 description: "The latency the watcher hint buys, timed end to end through the running daemon. A save on a 2,461-file Go repository becomes queryable in 127 ms at p50 and 173 ms at p99, against 34.7 s before D-51."
 tags: [latency, measurement, watcher, attestation]
-status: stable
 runtime: python
 generated: { by: claude/opus-5, at: 2026-09-01T15:40:00Z }
 parameters:
@@ -18,10 +17,12 @@ attester:
 stale_after: 2027-09-01T00:00:00Z
 sources:
   - id: freshness-run
-    resource: tests/test_freshness.py
+    resource: ../../tests/test_freshness.py
+    title: "tests/test_freshness.py"
     last_modified: 2026-09-01T00:00:00Z
   - id: overlay-defect
     resource: ../defects/the-overlay-ran-on-every-save.md
+    title: "The overlay ran on every save"
     last_modified: 2026-09-01T00:00:00Z
 ---
 

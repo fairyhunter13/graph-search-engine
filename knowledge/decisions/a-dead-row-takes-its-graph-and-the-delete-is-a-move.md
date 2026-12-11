@@ -1,20 +1,23 @@
 ---
 type: Decision
-resource: src/graphrag/quarantine.py
+resource: ../../src/graphrag/quarantine.py
 title: A dead row takes its graph, and the delete is a move
 description: "Removing a row freed no disk at all: the graph stayed until a human typed a prune. The reaper now takes the graph too, behind an idle floor, and it moves it into a week-long quarantine rather than deleting it."
 tags: [registry, prune, storage, fleet]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-31T00:00:00Z }
 sources:
   - id: quarantine
-    resource: src/graphrag/quarantine.py
+    resource: ../../src/graphrag/quarantine.py
+    title: "src/graphrag/quarantine.py"
   - id: prune
-    resource: src/graphrag/prune.py
+    resource: ../../src/graphrag/prune.py
+    title: "src/graphrag/prune.py"
   - id: registry
-    resource: src/graphrag/registry.py
+    resource: ../../src/graphrag/registry.py
+    title: "src/graphrag/registry.py"
   - id: cli
-    resource: src/graphrag/cli.py
+    resource: ../../src/graphrag/cli.py
+    title: "src/graphrag/cli.py"
 ---
 
 # The asymmetry this closes

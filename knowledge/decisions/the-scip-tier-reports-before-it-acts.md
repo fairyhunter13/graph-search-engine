@@ -1,20 +1,23 @@
 ---
 type: Decision
-resource: src/graphrag/scip/run.py
+resource: ../../src/graphrag/scip/run.py
 title: The SCIP tier reports its readiness before anything acts on it
 description: "Five tiers -- ready, installable, unconfigured, manual, absent -- named per root by `run.readiness` and printed by `doctor`. Over 375 enrolled roots the estate reads 338 manual, 120 unconfigured, 21 absent, 9 installable and 2 ready as indexer/root pairs, and 330/114/21/9/2 once worktrees are grouped under the repository they belong to -- the two actionable tiers do not move. The population an install helper serves is 9 roots and not the 16 estimated. The tier that had to be invented is `unconfigured`: without it a build-unit fallback read as a build unit and 121 TypeScript roots stood as installable when 119 hold no tsconfig at all."
 tags: [scip, readiness, fleet, census, install, overlay]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: readiness
-    resource: src/graphrag/scip/run.py
+    resource: ../../src/graphrag/scip/run.py
+    title: "src/graphrag/scip/run.py"
   - id: helper
-    resource: src/graphrag/scip/deps.py
+    resource: ../../src/graphrag/scip/deps.py
+    title: "src/graphrag/scip/deps.py"
   - id: doctor
-    resource: src/graphrag/cli.py
+    resource: ../../src/graphrag/cli.py
+    title: "src/graphrag/cli.py"
   - id: census
-    resource: scripts/scip_census.py
+    resource: ../../scripts/scip_census.py
+    title: "scripts/scip_census.py"
 ---
 
 # What a tier says

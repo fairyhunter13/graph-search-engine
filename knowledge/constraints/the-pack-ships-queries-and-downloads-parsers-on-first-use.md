@@ -1,19 +1,17 @@
 ---
 type: Constraint
-resource: src/graphrag/grammars.py
+resource: ../../src/graphrag/grammars.py
 title: The pack ships its queries in the wheel and downloads a parser on first use
 description: "Query text arrives with the install, and a parser arrives over the network on first use, so an air-gapped install needs a seeded cache."
 tags: [tree-sitter, install, offline, cache]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: grammars-module
-    resource: src/graphrag/grammars.py
+    resource: ../../src/graphrag/grammars.py
+    title: "src/graphrag/grammars.py"
   - id: pack
     resource: https://pypi.org/project/tree-sitter-language-pack/
-    digest: sha256:96782bd88889418c7efdb8ab958aca2491fe510bd942a91fdb8e9bd9113cf07e
+    title: "https://pypi.org/project/tree-sitter-language-pack/"
 ---
 
 # Two halves of the pack arrive at different times

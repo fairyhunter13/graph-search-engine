@@ -1,18 +1,20 @@
 ---
 type: Defect
-resource: src/graphrag/query.py
+resource: ../../src/graphrag/query.py
 title: An empty caller list carried no reason, on a corpus that holds 17 references to the name
 description: "A caller question walks back through resolution, so a reference the resolver cannot place is never counted. The answer was an empty list with a capability report that named no gap, which is the confidently wrong answer this engine's own module docstring says it exists to avoid."
 tags: [resolution, honesty, gaps, go]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-22T12:40:38Z }
 sources:
   - id: query
-    resource: src/graphrag/query.py
+    resource: ../../src/graphrag/query.py
+    title: "src/graphrag/query.py"
   - id: case
-    resource: tests/test_index.py
+    resource: ../../tests/test_index.py
+    title: "tests/test_index.py"
   - id: sibling
-    resource: knowledge/defects/a-start-with-four-homonyms-answered-for-one.md
+    resource: /defects/a-start-with-four-homonyms-answered-for-one.md
+    title: "A start with several homonyms answered for one of them and said nothing"
 ---
 
 # What it did

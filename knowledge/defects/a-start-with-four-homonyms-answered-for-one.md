@@ -1,18 +1,20 @@
 ---
 type: Defect
-resource: src/graphrag/query.py
+resource: ../../src/graphrag/query.py
 title: A start with several homonyms answered for one of them and said nothing
 description: "_resolve_start read find_symbol with limit=1 and took the first row, so a question about a name was answered for whichever definition FTS ranked first. ambiguous stayed 0, because it counts the candidates of each edge and not the candidates of the start."
 tags: [resolution, ambiguity, mcp, honesty]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-22T12:40:38Z }
 sources:
   - id: resolve
-    resource: src/graphrag/query.py
+    resource: ../../src/graphrag/query.py
+    title: "src/graphrag/query.py"
   - id: case
-    resource: tests/test_index.py
+    resource: ../../tests/test_index.py
+    title: "tests/test_index.py"
   - id: surface
-    resource: src/graphrag/tools.py
+    resource: ../../src/graphrag/tools.py
+    title: "src/graphrag/tools.py"
 ---
 
 # What it did

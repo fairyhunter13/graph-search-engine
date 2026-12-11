@@ -1,18 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/prune.py
+resource: ../../src/graphrag/prune.py
 title: A row leaves on a delete event and never on a scan
 description: "The registry refused to prune a missing path, because an unmount and a deletion look the same to a scan. They do not look the same to a delete event, so removal became automatic on the event, behind a parent test and a grace period."
 tags: [registry, watcher, fleet, federation]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
 sources:
   - id: prune
-    resource: src/graphrag/prune.py
+    resource: ../../src/graphrag/prune.py
+    title: "src/graphrag/prune.py"
   - id: watch
-    resource: src/graphrag/watch.py
+    resource: ../../src/graphrag/watch.py
+    title: "src/graphrag/watch.py"
   - id: registry
-    resource: src/graphrag/registry.py
+    resource: ../../src/graphrag/registry.py
+    title: "src/graphrag/registry.py"
 ---
 
 # The rule this replaces, and what it was right about

@@ -1,10 +1,9 @@
 ---
 type: Decision
-resource: src/graphrag/scip/run.py
+resource: ../../src/graphrag/scip/run.py
 title: PHP gets no SCIP tier, PHPStan is deferred, and the resolver is the next buy
 description: "`scip-php` is registered with no command, and it stays that way. It needs a Composer install no PHP tree in this estate has, and the generations where the miss is recoverable are CodeIgniter, which it cannot read. PHPStan is the stronger instrument and needs a bridge nobody has written. The measured ceiling says fix the resolver instead."
 tags: [scip, php, phpstan, resolution, measurement, gen-1, gen-2, gen-3]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
 ---
 

@@ -1,18 +1,20 @@
 ---
 type: Defect
-resource: src/graphrag/cli.py, src/graphrag/registry.py
+resource: ../../src/graphrag/cli.py
 title: Prune wiped the graph but kept the directory
 description: "`prune --apply` called `store.wipe`, which unlinks graph.db and its WAL sidecars but leaves the directory. `unclaimed_stores` counts a directory, so the count never reached zero and every run listed the same orphans."
 tags: [prune, operations, registry, convergence]
-status: stable
 generated: { by: claude/opus-4.8, at: 2026-08-28T00:45:00Z }
 sources:
   - id: prune
-    resource: src/graphrag/cli.py
+    resource: ../../src/graphrag/cli.py
+    title: "src/graphrag/cli.py"
   - id: sweep
-    resource: src/graphrag/registry.py
+    resource: ../../src/graphrag/registry.py
+    title: "src/graphrag/registry.py"
   - id: case
-    resource: tests/test_registry.py
+    resource: ../../tests/test_registry.py
+    title: "tests/test_registry.py"
 ---
 
 # What was wrong

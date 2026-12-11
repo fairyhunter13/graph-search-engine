@@ -1,16 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/store.py
+resource: ../../src/graphrag/store.py
 title: Reclaim never reclaimed a page
 description: "`PRAGMA auto_vacuum` read 0 on 373 of 375 stores, so `PRAGMA incremental_vacuum` did nothing on any of them. The Gen-2 PHP app held 151 MB over about 9.7 MB of live data. The pragma takes only on a database whose header is not yet written, and every store older than the line ignored it."
 tags: [sqlite, storage, vacuum]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: connect
-    resource: src/graphrag/store.py
+    resource: ../../src/graphrag/store.py
+    title: "src/graphrag/store.py"
   - id: reclaim
-    resource: src/graphrag/store.py
+    resource: ../../src/graphrag/store.py
+    title: "src/graphrag/store.py"
 ---
 
 # What is wrong

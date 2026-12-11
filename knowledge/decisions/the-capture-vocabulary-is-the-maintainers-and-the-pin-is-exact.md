@@ -1,21 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/queries.py
+resource: ../../src/graphrag/queries.py
 title: The capture vocabulary belongs to the pack maintainer, so the pin is exact and a test grades every name
 description: "The pack maintainer curates the tags queries, so the capture names drift with the pin, and every name is mapped or listed as ignored."
 tags: [tree-sitter, vocabulary, pin, extraction]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: queries-module
-    resource: src/graphrag/queries.py
+    resource: ../../src/graphrag/queries.py
+    title: "src/graphrag/queries.py"
   - id: queries-test
-    resource: tests/test_queries.py
+    resource: ../../tests/test_queries.py
+    title: "tests/test_queries.py"
   - id: pack
     resource: https://pypi.org/project/tree-sitter-language-pack/
-    digest: sha256:96782bd88889418c7efdb8ab958aca2491fe510bd942a91fdb8e9bd9113cf07e
+    title: "https://pypi.org/project/tree-sitter-language-pack/"
 ---
 
 # The fact this decision answers

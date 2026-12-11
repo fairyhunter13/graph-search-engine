@@ -1,21 +1,20 @@
 ---
 type: Constraint
-resource: src/graphrag/scip/run.py
+resource: ../../src/graphrag/scip/run.py
 title: SymbolInformation.kind is a per-indexer capability, and 0 does not mean unspecified
 description: "Five of the ten live SCIP indexers leave the kind field at 0, so 0 means the tool declined to answer."
 tags: [scip, capability, kind, overlay]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: scip-run
-    resource: src/graphrag/scip/run.py
+    resource: ../../src/graphrag/scip/run.py
+    title: "src/graphrag/scip/run.py"
   - id: scip-ingest
-    resource: src/graphrag/scip/ingest.py
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
   - id: scip-proto
     resource: https://github.com/scip-code/scip/blob/main/scip.proto
-    digest: sha256:b38021b65ef90cbbf6af9c829ff75192859ad9b5da05439ef154bea4ceb2bf03
+    title: "https://github.com/scip-code/scip/blob/main/scip.proto"
 ---
 
 # The field looks universal and is not

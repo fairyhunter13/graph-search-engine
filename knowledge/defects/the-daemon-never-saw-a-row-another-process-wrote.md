@@ -1,11 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/watch.py, src/graphrag/tools.py, tests/test_watch.py
+resource: ../../src/graphrag/watch.py
 title: The daemon never saw a row another process wrote
 description: "`rearm_if_changed` had one caller, inside the watch loop and only after a prune. `graphrag index` enrols from the operator's own process, so a row added that way was watched only after a restart. Its changes were never indexed and its deletion was never seen."
 tags: [watcher, registry, federation, pruning, inotify]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
+sources:
+  - id: tools
+    resource: ../../src/graphrag/tools.py
+    title: "src/graphrag/tools.py"
+  - id: test-watch
+    resource: ../../tests/test_watch.py
+    title: "tests/test_watch.py"
 ---
 
 # What was observed

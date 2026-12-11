@@ -1,16 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/scip/ingest.py
+resource: ../../src/graphrag/scip/ingest.py
 title: The overlay writes an FTS column and never the index
 description: "`_upgrade_node` updates `qualified_name`, which `nodes_fts` indexes, and the overlay can insert nodes. There is no FTS trigger, so neither write reaches the index. It is correct today only because `index.py` runs the overlay one line before `rebuild_fts`."
 tags: [scip, fts, indexing]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: upgrade
-    resource: src/graphrag/scip/ingest.py
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
   - id: order
-    resource: src/graphrag/index.py
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
 ---
 
 # What is wrong

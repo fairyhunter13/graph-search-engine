@@ -1,16 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/scip/ingest.py
+resource: ../../src/graphrag/scip/ingest.py
 title: The overlay believed an artifact older than the file it described
 description: "An occurrence is a byte range into the text the indexer read, and this tier writes at confidence 1.0 -- above every ranked candidate it replaces. A file edited after the artifact was written holds different bytes at the same range, so a stale span that still lands on a node is a wrong answer outranking the right one. `ingest` now skips a document whose file is newer than the artifact."
 tags: [scip, staleness, edges, confidence]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: ingest
-    resource: src/graphrag/scip/ingest.py
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
   - id: case
-    resource: tests/test_scip_ingest.py
+    resource: ../../tests/test_scip_ingest.py
+    title: "tests/test_scip_ingest.py"
 ---
 
 # What went wrong

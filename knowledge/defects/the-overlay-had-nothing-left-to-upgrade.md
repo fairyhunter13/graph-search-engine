@@ -1,16 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/scip/ingest.py
+resource: ../../src/graphrag/scip/ingest.py
 title: The overlay had nothing left to upgrade
 description: "`_rewrite_call` upgraded a call site only where a stored `CALLS` edge already sat at that byte. Query-time resolution stopped storing every cross-file call edge, so the SCIP tier could upgrade only same-file calls -- the ones it adds least to."
 tags: [scip, resolution, indexing]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: rewrite
-    resource: src/graphrag/scip/ingest.py
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
   - id: case
-    resource: tests/test_scip_ingest.py
+    resource: ../../tests/test_scip_ingest.py
+    title: "tests/test_scip_ingest.py"
 ---
 
 # What broke

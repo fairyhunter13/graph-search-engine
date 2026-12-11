@@ -15,18 +15,11 @@
   it](a-member-call-is-about-43-percent-of-call-sites.md) - About 43% of call sites are member
   calls, and no syntactic rule places the receiver, so the engine refuses those sites rather than
   guessing.
-* [A pass reparses the tree, because resolution is global](a-pass-reparses-the-tree-because-resolution-is-global.md) - Every reference is
-  scored against the whole symbol table. A pass that reparsed only the edited file would price
-  every other file as a repo that does not define the name. Per-file facts are not persisted, so
-  there is nothing to reuse.
+* [A pass reparses the tree, because resolution is global](a-pass-reparses-the-tree-because-resolution-is-global.md) - Every reference is scored against the whole symbol table. A pass that reparsed only the edited file would price every other file as a repo that does not define the name. Per-file facts are not persisted, so there is nothing to reuse.
 * [A pass waits 15 seconds for the project to go quiet, and a query may be that far behind the
   disk](a-pass-waits-for-the-project-to-go-quiet.md) - **Deprecated 2026-09-01.** Watch batches
   carried one event each, 5 to 20 seconds apart, so the debounce merged almost nothing and every
   save bought a whole-tree pass. The window hedged that cost, and `D-47` removed the cost.
-* [A stale date without an explicit UTC offset reads as fresh
-  forever](a-stale-date-needs-an-explicit-utc-offset.md) - OKF section 5 wants an absolute instant.
-  An offset-free value parses, passes the standard rule set, and turns freshness checking off with
-  no error, so the gate here runs the strict rule set.
 * [An occurrence range comes in three shapes, and scip-java emits only the
   newest](an-occurrence-range-comes-in-three-shapes.md) - SCIP v0.8.0 deprecated the flat integer
   range for a typed one, and scip-java emits only the typed form, so a one-shape reader gets

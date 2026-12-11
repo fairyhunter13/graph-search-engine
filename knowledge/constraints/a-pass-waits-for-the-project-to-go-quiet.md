@@ -1,16 +1,25 @@
 ---
 type: Constraint
-resource: src/graphrag/index.py, src/graphrag/watch.py, src/graphrag/config.py
+resource: ../../src/graphrag/index.py
 title: A pass waits 15 seconds for the project to go quiet, and a query may be that far behind the disk
 description: "Deprecated on 2026-09-01 with `WATCH_QUIET_MS`. The window hedged a whole-tree pass, and `D-47` made the pass per file, so the 15 seconds became pure latency. Watch batches carried one event each, 5 to 20 seconds apart, so the debounce merged almost nothing and every save bought a whole-tree pass. The countdown restarts on each event, and an explicit index call pulls the job forward."
 tags: [watcher, indexing, throughput, freshness, deviation]
 status: deprecated
+superseded_by: /decisions/the-watcher-hints-and-the-scan-reconciles.md
 generated: { by: claude/opus-5, at: 2026-08-27T00:00:00Z }
 sources:
   - id: queue
-    resource: src/graphrag/index.py
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
   - id: run-ledger
-    resource: ~/.local/share/graphrag/ledgers/run.jsonl
+    resource: ../../../../../../.local/share/graphrag/ledgers/run.jsonl
+    title: ".local/share/graphrag/ledgers/run.jsonl"
+  - id: watch
+    resource: ../../src/graphrag/watch.py
+    title: "src/graphrag/watch.py"
+  - id: config
+    resource: ../../src/graphrag/config.py
+    title: "src/graphrag/config.py"
 ---
 
 # What the ledger showed

@@ -1,11 +1,14 @@
 ---
 type: Decision
-resource: src/graphrag/scip/run.py, src/graphrag/scip/__init__.py
+resource: ../../src/graphrag/scip/run.py
 title: Go and TypeScript get a SCIP tier, and every other language in this estate gets none
 description: "Nine indexers are registered and three carry a command, but an operator can feed any of the nine by hand, so this is a decision and not a code limit. Measured over 372 stores: Go and TypeScript are kept, PHP and Python are refused, Java is deferred with one bounded experiment, and Vue is the wrong instrument entirely."
 tags: [scip, decision, measurement, coverage, upstream, go, typescript, python, java, vue]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
+sources:
+  - id: init
+    resource: ../../src/graphrag/scip/__init__.py
+    title: "src/graphrag/scip/__init__.py"
 ---
 
 # What the engine offers, and what it does not limit

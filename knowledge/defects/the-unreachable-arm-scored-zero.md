@@ -1,20 +1,23 @@
 ---
 type: Defect
-resource: scripts/two_engine_measure.py
+resource: ../../scripts/two_engine_measure.py
 title: An unreachable arm scored zero, and a failed run left a receipt that read as a measurement
 description: "The two-engine receipt carried f1_lexical 0.0 against a claim of 0.412. Neither arm regressed: the coderag daemon was down, an empty result set scores zero, and the run wrote its receipt before the assertion that would have failed on it."
 tags: [attestation, measurement, provenance]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T21:50:00Z }
 sources:
   - id: measure
-    resource: scripts/two_engine_measure.py
+    resource: ../../scripts/two_engine_measure.py
+    title: "scripts/two_engine_measure.py"
   - id: engines-case
-    resource: tests/test_two_engine.py
+    resource: ../../tests/test_two_engine.py
+    title: "tests/test_two_engine.py"
   - id: attester
-    resource: knowledge/attesters/measurement_equality.py
+    resource: /attesters/measurement_equality.py
+    title: "/attesters/measurement_equality.py"
   - id: concept
-    resource: knowledge/computations/the-graph-answers-the-caller-question.md
+    resource: /computations/the-graph-answers-the-caller-question.md
+    title: "The graph answers the caller question, and the retrieval index does not"
 ---
 
 # What happened

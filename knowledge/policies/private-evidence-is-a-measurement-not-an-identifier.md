@@ -1,16 +1,17 @@
 ---
 type: Policy
-resource: tests/test_hygiene.py
+resource: ../../tests/test_hygiene.py
 title: Evidence from a private corpus travels as a measurement, never as an identifier
 description: "This repository is public and most of its defects are found on private code. A count carries the finding and names nothing, so a count is what gets written down. The ban list cannot enforce this: it holds the names somebody thought to add, and a type name borrowed from a client's tree is never one of them."
 tags: [hygiene, publishing, evidence, policy]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-22T12:40:38Z }
 sources:
   - id: gate
-    resource: tests/test_hygiene.py
+    resource: ../../tests/test_hygiene.py
+    title: "tests/test_hygiene.py"
   - id: history
-    resource: knowledge/defects/an-empty-caller-list-carried-no-reason.md
+    resource: /defects/an-empty-caller-list-carried-no-reason.md
+    title: "An empty caller list carried no reason, on a corpus that holds 17 references to the name"
 ---
 
 # The rule

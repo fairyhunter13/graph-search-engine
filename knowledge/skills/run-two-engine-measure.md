@@ -1,10 +1,9 @@
 ---
 type: Skill
-resource: scripts/two_engine_measure.py
+resource: ../../scripts/two_engine_measure.py
 title: Run the two-engine caller-question set and return a receipt
 description: "The run procedure behind the routing-rule measurement. It runs one anchored test over this repo's own tree with both engines live, reads the scores out of the run, and returns the receipt fields the attester inspects."
 tags: [okf, attestation, measurement, routing, two-engine]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T07:57:11Z }
 ---
 

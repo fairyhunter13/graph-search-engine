@@ -1,18 +1,20 @@
 ---
 type: Defect
-resource: docs/test-plan.md
+resource: ../../docs/test-plan.md
 title: The plan pair described a gate that was gone
 description: "docs/test-plan.md and .github/workflows/ci.yml both described a five-check pre-push gate over the plan pair. 832b1bb deleted that block from .githooks/pre-push on 2026-08-29 and neither document moved. Nothing graded the pair for three days: 6 done rows named tests that no longer exist, 4 owned paths named deleted files, 26 tests were written that no row names, and 1 dev row covered nothing. The gate is now tests/test_plan_pair.py, which the suite runs."
 tags: [plan-pair, gate, drift, docs]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: gate
-    resource: tests/test_plan_pair.py
+    resource: ../../tests/test_plan_pair.py
+    title: "tests/test_plan_pair.py"
   - id: hook
-    resource: .githooks/pre-push
+    resource: ../../.githooks/pre-push
+    title: ".githooks/pre-push"
   - id: plan
-    resource: docs/test-plan.md
+    resource: ../../docs/test-plan.md
+    title: "docs/test-plan.md"
 ---
 
 # What happened

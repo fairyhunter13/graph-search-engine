@@ -1,20 +1,23 @@
 ---
 type: Decision
-resource: src/graphrag/dbread.py
+resource: ../../src/graphrag/dbread.py
 title: A build-free engine resolves at query time, and stores only what one file decides
 description: "No work that depends on more than one file may happen at index time. A same-file and a same-class reference is decided by its own file and stored as an edge. Every reference that leaves its file is a `refs` row, scored on read."
 tags: [resolution, indexing, query, incrementality]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: dbread
-    resource: src/graphrag/dbread.py
+    resource: ../../src/graphrag/dbread.py
+    title: "src/graphrag/dbread.py"
   - id: derive
-    resource: src/graphrag/derive.py
+    resource: ../../src/graphrag/derive.py
+    title: "src/graphrag/derive.py"
   - id: split
-    resource: src/graphrag/indexwrite.py
+    resource: ../../src/graphrag/indexwrite.py
+    title: "src/graphrag/indexwrite.py"
   - id: guard
-    resource: tests/test_resolvedb.py
+    resource: ../../tests/test_resolvedb.py
+    title: "tests/test_resolvedb.py"
 ---
 
 # The choice

@@ -1,10 +1,11 @@
 ---
 type: Decision
-resource: knowledge/decisions/the-project-config-is-the-scip-opt-in-and-the-env-only-subtracts.md
+resource: /decisions/the-project-config-is-the-scip-opt-in-and-the-env-only-subtracts.md
 title: The project config is the SCIP opt-in, and the environment switch only subtracts
 description: "Two switches that both default off make the first one unreachable. The project asks for the overlay in its own config, and the environment variable exists so an operator can disable the tier on one machine."
 tags: [scip, config, overlay, auto]
 status: deprecated
+superseded_by: /decisions/the-scip-overlay-is-auto-by-language-and-a-project-opts-out.md
 generated: { by: claude/opus-5, at: 2026-08-27T09:15:52Z }
 ---
 

@@ -1,18 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/prune.py
+resource: ../../src/graphrag/prune.py
 title: An absent directory is three answers and only one is a deletion
 description: "inotify has no replay, so a repository deleted while the daemon was down is invisible forever. The cold-start reconciliation reports rather than acts, and answers four ways: the recorded st_dev is what separates a deleted repository from an unmounted volume."
 tags: [registry, prune, fleet, operations]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-31T00:00:00Z }
 sources:
   - id: prune
-    resource: src/graphrag/prune.py
+    resource: ../../src/graphrag/prune.py
+    title: "src/graphrag/prune.py"
   - id: entry
-    resource: src/graphrag/entry.py
+    resource: ../../src/graphrag/entry.py
+    title: "src/graphrag/entry.py"
   - id: registry
-    resource: src/graphrag/registry.py
+    resource: ../../src/graphrag/registry.py
+    title: "src/graphrag/registry.py"
 ---
 
 # The blind spot

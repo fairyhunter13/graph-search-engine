@@ -1,18 +1,17 @@
 ---
 type: Constraint
-resource: src/graphrag/scip/run.py
+resource: ../../src/graphrag/scip/run.py
 title: Every SCIP indexer needs a resolved build and tree-sitter needs none
 description: "A SCIP index needs the project's dependencies resolved and its build working, and a tree-sitter parse needs only the bytes of one file."
 tags: [scip, tree-sitter, build, overlay]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: scip-run
-    resource: src/graphrag/scip/run.py
+    resource: ../../src/graphrag/scip/run.py
+    title: "src/graphrag/scip/run.py"
   - id: extract-module
-    resource: src/graphrag/extract.py
+    resource: ../../src/graphrag/extract.py
+    title: "src/graphrag/extract.py"
 ---
 
 # The asymmetry

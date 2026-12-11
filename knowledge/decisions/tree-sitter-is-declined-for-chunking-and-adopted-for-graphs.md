@@ -1,22 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/extract.py
+resource: ../../src/graphrag/extract.py
 title: tree-sitter is declined for chunking and adopted for graphs, because those are two questions
 description: "The semantic engine rejected tree-sitter for chunking and dropped a graph tool with it, and that drop stands because this engine asks a different question."
 tags: [tree-sitter, scope, two-engine, coderag]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: coderag-chunker
     resource: https://github.com/fairyhunter13/rag-search-engine/blob/main/knowledge/decisions/one-chunker-and-it-is-third-party.md
-    digest: sha256:ca22ceea45cc6bcf738dfca2523f60d7b51a7a836266ccc5f9a91c4b82483da6
+    title: "https://github.com/fairyhunter13/rag-search-engine/blob/main/knowledge/decisions/one-chunker-and-it-is-third-party.md"
   - id: coderag-tools
     resource: https://github.com/fairyhunter13/rag-search-engine/blob/main/knowledge/decisions/two-tools-and-the-operator-surface-is-the-cli.md
-    digest: sha256:72c3f053a53f429672eb28eb2645218917ead39ba6948fbbe3d9eb4ddf11834b
+    title: "https://github.com/fairyhunter13/rag-search-engine/blob/main/knowledge/decisions/two-tools-and-the-operator-surface-is-the-cli.md"
   - id: extractor
-    resource: src/graphrag/extract.py
+    resource: ../../src/graphrag/extract.py
+    title: "src/graphrag/extract.py"
 ---
 
 # A reader who finds only the coderag record concludes this work was refused

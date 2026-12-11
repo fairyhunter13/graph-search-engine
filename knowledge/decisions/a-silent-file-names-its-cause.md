@@ -1,18 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/store.py
+resource: ../../src/graphrag/store.py
 title: A silent file names its cause, and the census is what earns the column
 description: "24,318 of 101,000 files across 376 stores read `tier='none'` and nothing else, and five different causes wore that one name. `files.reason` separates them from a closed set of five. The motive the column was first asked for -- a skip cache for pathological files -- is dropped, because an unchanged file never reaches the extractor. What earns it instead is that 6,301 of those files are in languages with the full capability set, silent for no recorded reason."
 tags: [store, schema, diagnostics, census, extraction]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: schema
-    resource: src/graphrag/store.py
+    resource: ../../src/graphrag/store.py
+    title: "src/graphrag/store.py"
   - id: tier
-    resource: src/graphrag/indexwrite.py
+    resource: ../../src/graphrag/indexwrite.py
+    title: "src/graphrag/indexwrite.py"
   - id: diff
-    resource: src/graphrag/discover.py
+    resource: ../../src/graphrag/discover.py
+    title: "src/graphrag/discover.py"
 ---
 
 # The motive that was asked for, and why it is dropped

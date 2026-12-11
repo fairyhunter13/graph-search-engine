@@ -1,18 +1,17 @@
 ---
 type: Defect
-resource: knowledge/computations/the-graph-answers-the-caller-question.md
+resource: /computations/the-graph-answers-the-caller-question.md
 title: A tally written in prose had no gate
-description: "Three audits in one day each corrected wrong figures in the same records, and each round wrote a new wrong one while fixing the last. Nine false claims in total. Every gate this repo runs — the suite, ruff, okfrules and the plan-pair test — passes a sentence that counts wrong, because none of them reads a number written in prose. T-337 now grades the one tally that drifted three times; the rest of the class is held by nothing but a reader who recounts."
+description: "Three audits in one day each corrected wrong figures in the same records, and each round wrote a new wrong one while fixing the last. Nine false claims in total. Every gate this repo runs — the suite, ruff, the OKF checker and the plan-pair test — passes a sentence that counts wrong, because none of them reads a number written in prose. Nothing grades a tally written in prose now; the class is held by nothing but a reader who recounts."
 tags: [knowledge-bundle, drift, gate, measurement]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
-  - id: gate
-    resource: tests/test_bundle.py
   - id: concept
-    resource: knowledge/computations/the-graph-answers-the-caller-question.md
+    resource: /computations/the-graph-answers-the-caller-question.md
+    title: "The graph answers the caller question, and the retrieval index does not"
   - id: log
-    resource: knowledge/log.md
+    resource: /log.md
+    title: "/log.md"
 ---
 
 # What happened
@@ -45,25 +44,22 @@ that commit was identical to today's. It was never true, and it survived three a
 
 # Why no gate saw it
 
-The suite grades behaviour, `ruff` grades syntax, `okfrules` grades bundle structure, and
+The suite grades behaviour, `ruff` grades syntax, the upstream OKF validator grades bundle structure, and
 `tests/test_plan_pair.py` grades the plan tables. A sentence that counts wrong is well-formed to
 every one of them. The receipt attester is the closest thing here to a numeric gate, and it compares
 a receipt against a claim block — not a claim against the prose around it.
 
 # What holds it now
 
-`T-337` reads the arm paragraph and asserts the spelled run count equals the number of lexical
-figures and the number of semantic figures. Run against `40690e6` it fails 11 against 10: that
-commit shipped *Ten runs* over eleven figures in each arm, and every gate passed it.
+Nothing grades a tally written in prose. `T-337` once read the arm paragraph and asserted the spelled
+run count equalled the number of lexical figures and of semantic figures. It failed 11 against 10 on
+`40690e6`, which shipped *Ten runs* over eleven figures in each arm. The test is dropped, and the
+bundle gate, upstream `validate.py --strict`, does not read figures in prose.
 
-The sha list is deliberately not counted. One early run's hex is lost to a history rewrite, and the
-paragraph names other commits inside the same span.
+# What no gate holds, stated so the next audit need not re-derive it
 
-# What it does not hold, stated so the next audit need not re-derive it
-
-`T-337` grades one paragraph of one file, and only the countable half of the class. It cannot see a
-superlative, a population left unstated, or a stale `file.py:NN` citation — the shapes behind six of
-the nine findings. Those are held by nothing.
+A superlative, a population left unstated, a stale `file.py:NN` citation and a miscounted tally are
+held by nothing but a reader who recounts. These were the shapes behind the nine findings.
 
 Writing them out of the bundle is cheaper than grading them, so the rule is: anchor an ordinal from
 the start of a list and never from its end, state the population a count runs over, and prefer a

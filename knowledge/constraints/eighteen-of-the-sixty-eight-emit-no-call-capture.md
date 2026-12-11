@@ -1,18 +1,17 @@
 ---
 type: Constraint
-resource: src/graphrag/grammars.py
+resource: ../../src/graphrag/grammars.py
 title: 18 of the 68 tagged grammars emit no call capture, so capability is per capture
 description: "50 of the 68 tagged grammars capture a call and 18 do not, so a tags file and a caller answer are different questions."
 tags: [tree-sitter, capability, calls, pin]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T10:15:05Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: grammars-module
-    resource: src/graphrag/grammars.py
+    resource: ../../src/graphrag/grammars.py
+    title: "src/graphrag/grammars.py"
   - id: grammars-test
-    resource: tests/test_grammars.py
+    resource: ../../tests/test_grammars.py
+    title: "tests/test_grammars.py"
 ---
 
 # The number, and the two tables it comes in

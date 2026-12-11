@@ -1,11 +1,17 @@
 ---
 type: Decision
-resource: src/graphrag/projcfg.py, src/graphrag/scip/__init__.py, src/graphrag/index.py
+resource: ../../src/graphrag/projcfg.py
 title: The SCIP overlay is auto by language, and a project opts out
 description: "Opt-in per project meant the overlay never reached a member repository, because writing a `.graphrag.yaml` into somebody else's checkout is not on offer. The overlay now runs for a language whose indexer is installed and needs no build the tree cannot resolve, unless `scip: false` says no."
 tags: [scip, config, overlay, auto]
-status: stable
 generated: { by: claude/sonnet-5, at: 2026-09-25T00:00:00Z }
+sources:
+  - id: init
+    resource: ../../src/graphrag/scip/__init__.py
+    title: "src/graphrag/scip/__init__.py"
+  - id: index
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
 ---
 
 # The defect this corrects

@@ -1,18 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/federation.py
+resource: ../../src/graphrag/federation.py
 title: A member is discovered by walking the symlinks under the root, and declaration adds to it
 description: "This engine declared its members until 2026-08-30. A workspace reaching ~360 repos through a symlink tree drifts on the first repo added, so discovery replaced declaration and federation_exclude replaced the operator's veto."
 tags: [federation, scope, registry, workspace]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
 sources:
   - id: federation
-    resource: src/graphrag/federation.py
+    resource: ../../src/graphrag/federation.py
+    title: "src/graphrag/federation.py"
   - id: config
-    resource: src/graphrag/projcfg.py
+    resource: ../../src/graphrag/projcfg.py
+    title: "src/graphrag/projcfg.py"
   - id: coderag-federation
     resource: https://github.com/fairyhunter13/rag-search-engine
+    title: "https://github.com/fairyhunter13/rag-search-engine"
 ---
 
 # What changed, and what argued against it

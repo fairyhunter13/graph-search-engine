@@ -1,11 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/scip/run.py, src/graphrag/scip/__init__.py, src/graphrag/scip/ingest.py
+resource: ../../src/graphrag/scip/run.py
 title: A project is not one build, so the overlay indexed one module of eight
 description: "`overlay` invoked each indexer once, at the project root. An indexer resolves the build it stands in and no other, so on the Go monorepo scip-go saw 2 of 2012 Go files, covered 0% and was correctly refused. The tier was unreachable for every multi-module repository, and the refusal named the coverage floor rather than the cause."
 tags: [scip, overlay, go, typescript, monorepo, coverage]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-30T00:00:00Z }
+sources:
+  - id: init
+    resource: ../../src/graphrag/scip/__init__.py
+    title: "src/graphrag/scip/__init__.py"
+  - id: ingest
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
 ---
 
 # What was measured

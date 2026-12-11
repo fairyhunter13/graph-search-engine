@@ -152,19 +152,19 @@ Expected: a missing attester or an unread receipt field fails the push.
 | T-25 | Plan mode still escapes the gate | S-10 | D-10 | done | (ccw) internal/hooks/twoengines_internal_test.go::TestPlanModeEscapesForEitherEngine |
 | T-26 | The unit reports started after the store opens | S-09 | D-11 | done | tests/test_systemd.py::test_notify_after_store_open |
 | T-27 | The reach hook enrols the session root | S-10 | D-11 | done | tests/test_systemd.py::test_reach_registers_the_root |
-| T-28 | The bundle root declares its OKF version | S-11 | D-12 | done | tests/test_bundle.py::test_root_index_declares_okf_version |
+| T-28 | The bundle root declares its OKF version -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-12 | dropped | tests/test_bundle.py::test_root_index_declares_okf_version |
 | T-29 | The attester accepts a sound receipt | S-11 | D-13 | done | tests/test_attester.py::test_sound_receipt_is_accepted |
 | T-30 | The attester rejects a changed number | S-11 | D-13 | done | tests/test_attester.py::test_changed_number_is_rejected |
-| T-31 | An offset-free stale date is rejected | S-11 | D-14 | done | tests/test_bundle.py::test_offset_free_stale_after_is_rejected |
+| T-31 | An offset-free stale date is rejected -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-14 | dropped | tests/test_bundle.py::test_offset_free_stale_after_is_rejected |
 | T-32 | A dropped receipt field fails the check -- dropped: the attester-contract gate went with `scripts/check_attester_contract.py` in `832b1bb` | S-11 | D-14 | dropped | tests/test_bundle.py::test_dropped_receipt_field_fails |
 | T-33 | TypeScript and PHP golden counts hold | S-01 | D-02 | done | tests/test_extract.py::test_typescript_golden_symbol_counts |
 | T-34 | A PHP static call needs the repair layer | S-01 | D-02 | done | tests/test_extract.py::test_a_php_static_call_needs_the_repair_layer |
 | T-35 | One import row per import statement | S-01 | D-02 | done | tests/test_extract.py::test_one_import_row_per_statement |
 | T-36 | A same-class call outranks every homonym | S-02 | D-03 | done | tests/test_resolve.py::test_a_same_class_call_beats_every_other_candidate |
 | T-37 | A global set below the floor is dropped | S-02 | D-03 | done | tests/test_resolve.py::test_a_global_set_below_the_floor_is_dropped_rather_than_ranked |
-| T-38 | Every concept carries the families this repo writes | S-11 | D-12 | done | tests/test_bundle.py::test_every_concept_carries_the_families_this_repo_writes |
-| T-39 | A timestamp survives a round trip through this reader | S-11 | D-12 | done | tests/test_bundle.py::test_a_timestamp_survives_a_round_trip_through_this_reader |
-| T-40 | No link in the bundle starts at the root | S-11 | D-12 | done | tests/test_bundle.py::test_no_link_in_the_bundle_starts_at_the_root |
+| T-38 | Every concept carries the families this repo writes -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-12 | dropped | tests/test_bundle.py::test_every_concept_carries_the_families_this_repo_writes |
+| T-39 | A timestamp survives a round trip through this reader -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-12 | dropped | tests/test_bundle.py::test_a_timestamp_survives_a_round_trip_through_this_reader |
+| T-40 | No link in the bundle starts at the root -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-12 | dropped | tests/test_bundle.py::test_no_link_in_the_bundle_starts_at_the_root |
 | T-41 | A run against another corpus is rejected | S-11 | D-13 | done | tests/test_attester.py::test_a_run_against_another_corpus_is_rejected |
 | T-42 | A missing receipt field is named | S-11 | D-13 | done | tests/test_attester.py::test_a_missing_receipt_field_is_named_rather_than_skipped |
 | T-43 | A claim no receipt field carries is refused | S-11 | D-13 | done | tests/test_attester.py::test_a_claim_no_receipt_field_carries_is_refused |
@@ -250,7 +250,7 @@ Expected: a missing attester or an unread receipt field fails the push.
 | T-123 | The two-engine receipt agrees with the concept | S-11 | D-21 | done | tests/test_two_engine.py::test_the_two_engine_receipt_agrees_with_the_concept |
 | T-124 | Every evidence value a real index writes is declared | S-01 | D-23 | done | tests/test_tools.py::test_every_evidence_value_a_real_index_writes_is_declared |
 | T-125 | A second ingest replaces its own implements edges | S-06 | D-24 | done | tests/test_scip_ingest.py::test_a_second_ingest_replaces_its_own_implements_edges |
-| T-126 | Every relative link in the bundle resolves | S-11 | D-12 | done | tests/test_bundle.py::test_every_relative_link_in_the_bundle_resolves |
+| T-126 | Every relative link in the bundle resolves -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-12 | dropped | tests/test_bundle.py::test_every_relative_link_in_the_bundle_resolves |
 | T-127 | The two questions reach the engines in order | S-10 | D-26 | done | tests/test_probe.py::test_the_two_questions_reach_the_engines_in_order |
 | T-128 | The plan skill is selected where it is earned | S-17 | D-26 | done | tests/test_probe.py::test_the_plan_skill_is_selected_where_it_is_earned |
 | T-129 | A file over the byte ceiling is not indexable | S-12 | D-01 | done | tests/test_discover.py::test_a_file_over_the_ceiling_is_not_indexable |
@@ -316,10 +316,10 @@ Expected: a missing attester or an unread receipt field fails the push.
 | T-189 | The counts report the resolved share | S-07 | D-01 | done | tests/test_store.py::test_counts_report_the_resolved_share |
 | T-190 | Deleting a file takes its FTS rows with it | S-07 | D-01 | done | tests/test_store.py::test_deleting_a_file_takes_its_fts_rows_with_it |
 | T-191 | The unique key is the identifier range | S-07 | D-01 | done | tests/test_store.py::test_the_unique_key_is_the_identifier_range |
-| T-192 | A bare verified mapping reads as a one-element list | S-11 | D-28 | done | tests/test_bundle.py::test_a_bare_verified_mapping_reads_as_a_one_element_list |
+| T-192 | A bare verified mapping reads as a one-element list -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-28 | dropped | tests/test_bundle.py::test_a_bare_verified_mapping_reads_as_a_one_element_list |
 | T-193 | Every index gloss is the description of its concept -- dropped: the check went with `scripts/check_index_gloss.py` in `832b1bb` | S-11 | D-29 | dropped | tests/test_bundle.py::test_every_index_gloss_is_its_concepts_description |
-| T-194 | A concept reads as reviewed only where a human stamped it | S-11 | D-28 | done | tests/test_bundle.py::test_a_concept_reads_as_reviewed_only_where_a_human_stamped_it |
-| T-195 | The trust tier reads the three cases section 5.3 names | S-11 | D-28 | done | tests/test_bundle.py::test_the_trust_tier_reads_the_three_cases_section_5_3_names |
+| T-194 | A concept reads as reviewed only where a human stamped it -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-28 | dropped | tests/test_bundle.py::test_a_concept_reads_as_reviewed_only_where_a_human_stamped_it |
+| T-195 | The trust tier reads the three cases section 5.3 names -- dropped: the OKF v0.3 gate, upstream validate.py --strict, grades it | S-11 | D-28 | dropped | tests/test_bundle.py::test_the_trust_tier_reads_the_three_cases_section_5_3_names |
 | T-196 | An unset watchdog interval sends no ping | S-09 | D-11 | done | tests/test_systemd.py::test_no_watchdog_means_no_pings |
 | T-197 | The pet reaches the notify socket | S-09 | D-11 | done | tests/test_systemd.py::test_the_pet_reaches_the_notify_socket |
 | T-198 | The watchdog directive has a keepalive | S-09 | D-11 | done | tests/test_systemd.py::test_the_watchdog_directive_has_a_keepalive |
@@ -458,7 +458,7 @@ Expected: a missing attester or an unread receipt field fails the push.
 | T-334 | A root reaches a receipt only as a digest | S-06 | D-57 | done | tests/test_scip_census.py::test_a_root_reaches_a_receipt_only_as_a_digest |
 | T-335 | The overlay arm refuses every root that is not ready | S-06 | D-57 | done | tests/test_scip_census.py::test_the_overlay_arm_refuses_every_root_that_is_not_ready |
 | T-336 | The share arm counts the stores it could not read | S-06 | D-57 | done | tests/test_scip_census.py::test_the_share_arm_counts_the_stores_it_could_not_read |
-| T-337 | The arm list counts agree with the number it states | S-11 | D-12 | done | tests/test_bundle.py::test_the_arm_list_counts_agree_with_the_number_it_states |
+| T-337 | The arm list counts agree with the number it states -- dropped: the gate went with `tests/test_bundle.py` | S-11 | D-12 | dropped | tests/test_bundle.py::test_the_arm_list_counts_agree_with_the_number_it_states |
 | T-338 | A federated fan-out yields in the order asked | S-08 | D-59 | done | tests/test_fanout.py::test_results_come_back_in_the_order_asked |
 | T-339 | A caller that stops early reads one window | S-08 | D-59 | done | tests/test_fanout.py::test_a_caller_that_stops_early_reads_one_window |
 | T-340 | One worker restores the plain sequential loop | S-08 | D-59 | done | tests/test_fanout.py::test_one_worker_restores_the_plain_loop |

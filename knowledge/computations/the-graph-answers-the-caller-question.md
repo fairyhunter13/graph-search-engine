@@ -1,10 +1,9 @@
 ---
 type: Attested Computation
-resource: scripts/two_engine_measure.py
+resource: ../../scripts/two_engine_measure.py
 title: The graph answers the caller question, and the retrieval index does not
 description: "The measurement that decides whether a second engine earns its process. Over ten caller questions the graph scores F1 1.000, against 0.407 lexical and 0.201 semantic. The class split it once carried is closed."
 tags: [routing, measurement, two-engine, attestation]
-status: stable
 runtime: python
 generated: { by: claude/opus-5, at: 2026-08-27T08:30:23Z }
 parameters:
@@ -14,15 +13,15 @@ executor:
   receipt: [test_node_id, corpus_ref, commit_sha, tree_dirty, outcome, n_questions, f1_graph, f1_lexical, f1_semantic, f1_graph_distinctive, f1_graph_collides]
 attester:
   resource: ../attesters/two_engine_receipt.py
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 stale_after: 2027-08-27T00:00:00Z
 sources:
   - id: two-engine-run
-    resource: scripts/two_engine_measure.py
+    resource: ../../scripts/two_engine_measure.py
+    title: "scripts/two_engine_measure.py"
     last_modified: 2026-08-27T00:00:00Z
   - id: extractor
-    resource: src/graphrag/extract.py
+    resource: ../../src/graphrag/extract.py
+    title: "src/graphrag/extract.py"
 ---
 
 # The claim

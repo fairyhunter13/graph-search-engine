@@ -1,16 +1,17 @@
 ---
 type: Defect
-resource: src/graphrag/index.py
+resource: ../../src/graphrag/index.py
 title: The overlay ran on every save
 description: "A hinted pass on the Go monorepo took 29.6 s of work for one changed file, and the SCIP overlay was 49 s of a 58 s profiled pass. The overlay re-runs the indexer and re-reads 1.8 M occurrences whatever changed, so it has no per-file form. It now rides the unhinted reconciler, the way `reclaim` does."
 tags: [scip, latency, indexing, watcher]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: overlay
-    resource: src/graphrag/index.py
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
   - id: ingest
-    resource: src/graphrag/scip/ingest.py
+    resource: ../../src/graphrag/scip/ingest.py
+    title: "src/graphrag/scip/ingest.py"
 ---
 
 # What is wrong

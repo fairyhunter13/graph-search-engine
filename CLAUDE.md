@@ -22,3 +22,5 @@ as a gap and say so. Never report it as nothing calling the symbol.
 
 `.githooks/pre-push` checks the plan pair and the `knowledge/` bundle. Install it with
 `git config core.hooksPath .githooks`.
+
+`knowledge/` is an OKF v0.3 bundle. Read it with the `okf-consume` skill and write it with `okf-generate`. `.githooks/pre-push` gates it with upstream `validate.py --strict`.

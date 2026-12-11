@@ -1,10 +1,9 @@
 ---
 type: Attested Computation
-resource: src/graphrag/resolve.py
+resource: ../../src/graphrag/resolve.py
 title: Import scoping collapses the candidate set by roughly nine times
 description: "The measurement the whole resolution design rests on. Global name matching gives 10.86 candidate files per call site on the pinned corpus, and import scoping gives 1.19."
 tags: [resolution, measurement, cpython, attestation]
-status: stable
 runtime: python
 generated: { by: claude/opus-5, at: 2026-08-27T06:12:26Z }
 parameters:
@@ -15,15 +14,16 @@ executor:
 attester:
   resource: ../attesters/measurement_equality.py
 verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
   - { by: human:maintainer, at: 2026-08-27T22:56:00Z }
 stale_after: 2027-08-27T00:00:00Z
 sources:
   - id: cpython-measure
     resource: https://github.com/python/cpython/tree/v3.12.7/Lib
+    title: "https://github.com/python/cpython/tree/v3.12.7/Lib"
     last_modified: 2026-08-27T00:00:00Z
   - id: resolve-module
-    resource: src/graphrag/resolve.py
+    resource: ../../src/graphrag/resolve.py
+    title: "src/graphrag/resolve.py"
 ---
 
 # The claim

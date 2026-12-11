@@ -1,18 +1,20 @@
 ---
 type: Decision
-resource: src/graphrag/index.py
+resource: ../../src/graphrag/index.py
 title: An index pass rewrites only the files that changed
 description: "The pass narrows what it rewrites and keeps one transaction. The whole-tree `DELETE FROM files` is gone, and the cascade from one file row now takes exactly the rows that pass is about to write back."
 tags: [indexing, incrementality, fts, transactions]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: pass
-    resource: src/graphrag/index.py
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
   - id: rewrite
-    resource: src/graphrag/indexwrite.py
+    resource: ../../src/graphrag/indexwrite.py
+    title: "src/graphrag/indexwrite.py"
   - id: guard
-    resource: tests/test_perfile.py
+    resource: ../../tests/test_perfile.py
+    title: "tests/test_perfile.py"
 ---
 
 # The choice

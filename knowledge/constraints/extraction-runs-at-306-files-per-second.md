@@ -1,17 +1,18 @@
 ---
 type: Constraint
-resource: src/graphrag/extract.py
+resource: ../../src/graphrag/extract.py
 title: Extraction runs at about 306 files per second, and the query is compiled once per language
 description: "The engine measured 117.8 files per second while it compiled a fresh query for every file. Compiling costs 3.82 ms against 0.58 ms to parse the file. One compile per language takes the same corpus to 306, and the floor is set from the measurement."
 tags: [throughput, extraction, measurement]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T06:24:30Z }
 sources:
   - id: cpython-lib
     resource: https://github.com/python/cpython/tree/v3.12.7/Lib
+    title: "https://github.com/python/cpython/tree/v3.12.7/Lib"
     last_modified: 2026-08-27T00:00:00Z
   - id: perf-case
-    resource: tests/test_perf.py
+    resource: ../../tests/test_perf.py
+    title: "tests/test_perf.py"
 ---
 
 # The measurement

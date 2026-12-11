@@ -1,16 +1,17 @@
 ---
 type: Decision
-resource: src/graphrag/query.py
+resource: ../../src/graphrag/query.py
 title: The transitive query buys no cache yet, and the measurement says where one would go
 description: "`blast_radius` at depth 3 was measured on two corpora before and after the stage-1 redesign and after `D-40`. On a 167-file repo p99 is 16.7 ms and no cache is warranted. On a 2,461-file Go monorepo p99 is 12.9 s and 37% of calls exceed a second — but cost per reached node fell 8.9 times over the same change, so the query got dearer by answering more, and a cache keyed on the start node and the depth is what the figure argues for."
 tags: [query, transitive, measurement, cache, go]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:
   - id: blast
-    resource: src/graphrag/query.py
+    resource: ../../src/graphrag/query.py
+    title: "src/graphrag/query.py"
   - id: memo
     resource: ../decisions/a-build-free-engine-resolves-at-query-time.md
+    title: "A build-free engine resolves at query time, and stores only what one file decides"
 ---
 
 # The ruling

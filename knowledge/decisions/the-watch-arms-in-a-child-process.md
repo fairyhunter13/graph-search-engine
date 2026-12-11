@@ -1,11 +1,17 @@
 ---
 type: Decision
-resource: src/graphrag/watch.py, src/graphrag/watchchild.py, tests/test_watch.py
+resource: ../../src/graphrag/watch.py
 title: The watch arms in a child process, because arming holds the GIL
 description: "watchfiles' `RustNotify` holds the GIL while its inotify thread walks every watched directory. In the daemon that stops every thread, the watchdog pinger among them. coderag lost 7 restarts to it on 2026-09-25, and this engine runs the same call over 103,476 watches."
 tags: [watcher, availability, watchdog, gil]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-25T20:15:00+07:00 }
+sources:
+  - id: watchchild
+    resource: ../../src/graphrag/watchchild.py
+    title: "src/graphrag/watchchild.py"
+  - id: test-watch
+    resource: ../../tests/test_watch.py
+    title: "tests/test_watch.py"
 ---
 
 # Decision

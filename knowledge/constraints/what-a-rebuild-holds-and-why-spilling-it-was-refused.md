@@ -1,18 +1,20 @@
 ---
 type: Constraint
-resource: src/graphrag/symtab.py, src/graphrag/index.py, src/graphrag/resolve.py
+resource: ../../src/graphrag/symtab.py
 title: A rebuild holds the whole repo, and 374 of 380 stores are too small for that to matter
 description: "A forced pass holds every file's facts at once: 120 MB for the 1786-file corpus, about 291 bytes per extracted record. Spilling `SymbolTable.files` to disk was proposed and refused on the population — the median store is 131 files and about 11 MB, and `table.files.get(path)` fires once per reference, 510,127 times on the one store that would gain."
 tags: [memory, indexing, resolution, refused]
-status: stable
 generated: { by: claude/opus-5, at: 2026-09-04T00:00:00Z }
 sources:
   - id: symtab-module
-    resource: src/graphrag/symtab.py
+    resource: ../../src/graphrag/symtab.py
+    title: "src/graphrag/symtab.py"
   - id: index-module
-    resource: src/graphrag/index.py
+    resource: ../../src/graphrag/index.py
+    title: "src/graphrag/index.py"
   - id: resolve-module
-    resource: src/graphrag/resolve.py
+    resource: ../../src/graphrag/resolve.py
+    title: "src/graphrag/resolve.py"
 ---
 
 # What a pass holds

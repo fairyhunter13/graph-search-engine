@@ -1,18 +1,17 @@
 ---
 type: Constraint
-resource: src/graphrag/tools.py
+resource: ../../src/graphrag/tools.py
 title: mcp 2.0 renames the server class and the tool schema attributes
 description: "The 2.0 line renames FastMCP to MCPServer and spells the tool schema attributes in snake_case. A conformance check written against inputSchema raises rather than failing, so it never reports the schema it was written to grade."
 tags: [mcp, tools, dependencies, conformance]
-status: stable
 generated: { by: claude/opus-5, at: 2026-08-27T06:42:41Z }
-verified:
-  - { by: process:okf-verify, at: 2026-08-27T11:36:40Z }
 sources:
   - id: pin
-    resource: pyproject.toml
+    resource: ../../pyproject.toml
+    title: "pyproject.toml"
   - id: schema-case
-    resource: tests/test_tools.py
+    resource: ../../tests/test_tools.py
+    title: "tests/test_tools.py"
 ---
 
 # What changed
