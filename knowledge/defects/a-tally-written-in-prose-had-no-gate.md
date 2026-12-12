@@ -2,7 +2,7 @@
 type: Defect
 resource: /computations/the-graph-answers-the-caller-question.md
 title: A tally written in prose had no gate
-description: "Three audits in one day each corrected wrong figures in the same records, and each round wrote a new wrong one while fixing the last. Nine false claims in total. Every gate this repo runs — the suite, ruff, the OKF checker and the plan-pair test — passes a sentence that counts wrong, because none of them reads a number written in prose. Nothing grades a tally written in prose now; the class is held by nothing but a reader who recounts."
+description: "Three audits in one day each corrected wrong figures in the same records, and each round wrote a new wrong one while fixing the last. Nine false claims in total. Every gate this repo runs — the suite, ruff, the upstream OKF validator and the plan-pair test — passes a sentence that counts wrong, because none of them reads a number written in prose. Nothing grades a tally written in prose now; the class is held by nothing but a reader who recounts."
 tags: [knowledge-bundle, drift, gate, measurement]
 generated: { by: claude/opus-5, at: 2026-09-01T00:00:00Z }
 sources:

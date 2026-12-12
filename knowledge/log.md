@@ -1,5 +1,9 @@
 # Bundle history
 
+## 2026-12-12
+
+* **Update**: Named the upstream OKF validator in the tally defect description.
+
 ## 2026-12-11
 
 * **Migration**: Moved the bundle to OKF v0.3: no log frontmatter, file-relative path fields, upstream validate.py --strict as the gate.

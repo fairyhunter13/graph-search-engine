@@ -45,7 +45,7 @@
   `832b1bb` cut the plan-pair block from the pre-push hook and both `docs/test-plan.md` and `ci.yml`
   kept describing it. Three days later 6 `done` rows named tests that no longer exist, 4 owned paths
   named deleted files, 26 tests no row names, and 1 dev row covered nothing. The gate is now a test.
-* [A tally written in prose had no gate](a-tally-written-in-prose-had-no-gate.md) - Three audits in one day each corrected wrong figures in the same records, and each round wrote a new wrong one while fixing the last. Nine false claims in total. Every gate this repo runs — the suite, ruff, the OKF checker and the plan-pair test — passes a sentence that counts wrong, because none of them reads a number written in prose. Nothing grades a tally written in prose now; the class is held by nothing but a reader who recounts.
+* [A tally written in prose had no gate](a-tally-written-in-prose-had-no-gate.md) - Three audits in one day each corrected wrong figures in the same records, and each round wrote a new wrong one while fixing the last. Nine false claims in total. Every gate this repo runs — the suite, ruff, the upstream OKF validator and the plan-pair test — passes a sentence that counts wrong, because none of them reads a number written in prose. Nothing grades a tally written in prose now; the class is held by nothing but a reader who recounts.
 * [A start with several homonyms answered for one of
   them](a-start-with-four-homonyms-answered-for-one.md) - `_resolve_start` read `find_symbol` with
   `limit=1` and took the first row, so a question about a name was answered for whichever
