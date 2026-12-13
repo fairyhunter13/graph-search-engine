@@ -99,8 +99,8 @@ is cheaper than either indexer.
 
 # What the Gen-1 miss is actually made of
 
-The Gen-1 PHP app was re-measured on 2026-08-30, read-only against store
-`gen1-php-app-1d64d72e801ee75b`. It holds 649 PHP files and 333 JavaScript files, and 61,613 `CALLS`
+The Gen-1 PHP app was re-measured on 2026-08-30, read-only against
+the Gen-1 PHP app's store directory. It holds 649 PHP files and 333 JavaScript files, and 61,613 `CALLS`
 edges of which 43,115 read `external`. The rest are `same_file` 8,640, `global` 7,324,
 `package` 1,608 and `same_class` 926. The four-way split of the 16,878 with a PHP caller, with
 the builtin list taken from `get_defined_functions()` on PHP 8.3.6 rather than from a hand list:

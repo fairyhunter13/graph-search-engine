@@ -1,5 +1,9 @@
 # Bundle history
 
+## 2026-12-13
+
+* **Update**: Removed a leftover private project label from the PHP SCIP-tier decision.
+
 ## 2026-12-12
 
 * **Update**: Named the upstream OKF validator in the tally defect description.
